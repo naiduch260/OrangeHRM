@@ -19,7 +19,7 @@ public class ScreenshotUtils {
 			System.out.println("file destination is: " + target.getPath());
 			
 		}catch(Exception e){
-			System.out.println("Exception while tacking screenshot: " + e.getMessage());
+			System.out.println("Exception while tacking screenshot like as: " + e.getMessage());
 		}
 	}
 }
