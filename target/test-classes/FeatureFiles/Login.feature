@@ -40,7 +40,3 @@ Feature: OrangeHRM application
     Examples:
       | userName | password |
       | Admin    |          |
-
-  Scenario Outline:
-    Given user is on webpage
-    Then user is on login
