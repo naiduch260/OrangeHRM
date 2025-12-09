@@ -40,3 +40,7 @@ Feature: OrangeHRM application
     Examples:
       | userName | password |
       | Admin    |          |
+      
+      
+      Scenario:
+

@@ -2,26 +2,26 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-11-12T14:35:08 IST" name="Default suite" finished-at="2025-11-12T14:35:19 IST" duration-ms="11492">
+  <suite started-at="2025-12-09T19:10:47 IST" name="Default suite" finished-at="2025-12-09T19:11:02 IST" duration-ms="15808">
     <groups>
       <group name="cucumber">
         <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:OrangeHRMTestRunner.OrangeHRMTestRunner@20d525]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
       </group> <!-- cucumber -->
     </groups>
-    <test started-at="2025-11-12T14:35:08 IST" name="Default test" finished-at="2025-11-12T14:35:19 IST" duration-ms="11492">
+    <test started-at="2025-12-09T19:10:47 IST" name="Default test" finished-at="2025-12-09T19:11:02 IST" duration-ms="15808">
       <class name="OrangeHRMTestRunner.OrangeHRMTestRunner">
-        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:OrangeHRMTestRunner.OrangeHRMTestRunner@20d525]" started-at="2025-11-12T14:35:08 IST" name="setUpClass" finished-at="2025-11-12T14:35:08 IST" duration-ms="587" status="PASS">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:OrangeHRMTestRunner.OrangeHRMTestRunner@20d525]" started-at="2025-12-09T19:10:47 IST" name="setUpClass" finished-at="2025-12-09T19:10:48 IST" duration-ms="911" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@5432c277]]>
+                <![CDATA[org.testng.TestRunner@18ac53e8]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUpClass -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:OrangeHRMTestRunner.OrangeHRMTestRunner@20d525]" started-at="2025-11-12T14:35:08 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-11-12T14:35:19 IST" duration-ms="10801" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:OrangeHRMTestRunner.OrangeHRMTestRunner@20d525]" started-at="2025-12-09T19:10:48 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-12-09T19:11:02 IST" duration-ms="14772" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -37,7 +37,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:OrangeHRMTestRunner.OrangeHRMTestRunner@20d525]" started-at="2025-11-12T14:35:19 IST" name="tearDownClass" finished-at="2025-11-12T14:35:19 IST" duration-ms="53" status="PASS">
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:OrangeHRMTestRunner.OrangeHRMTestRunner@20d525]" started-at="2025-12-09T19:11:02 IST" name="tearDownClass" finished-at="2025-12-09T19:11:02 IST" duration-ms="37" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDownClass -->
